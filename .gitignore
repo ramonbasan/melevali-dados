@@ -1,0 +1,3 @@
+release/
+*.pem.priv
+chave-dados-privada.pem
